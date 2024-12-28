@@ -41,6 +41,7 @@ enum class SettingId
     PrevTabHotkey,
     MonitorRotation,
     MonitorRotationHotkey,
+    AlwaysMaximize,
     ExcludedApps,
     AllowSnapChildWindows,
     DisableRoundCornersOnSnapping,

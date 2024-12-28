@@ -78,6 +78,8 @@ struct Settings
     PowerToysSettings::HotkeyObject prevTabHotkey = PowerToysSettings::HotkeyObject::from_settings(true, false, false, false, VK_PRIOR);
     bool monitorRotation = false;
     PowerToysSettings::HotkeyObject monitorRotationHotkey = PowerToysSettings::HotkeyObject::from_settings(false, false, true, false, 'X');
+    std::wstring alwaysMaximize = L"";
+    std::vector<std::wstring> alwaysMaximizeArray;
     std::wstring excludedApps = L"";
     std::vector<std::wstring> excludedAppsArray;
 };
