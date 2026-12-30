@@ -7,6 +7,7 @@ using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Diagnostics;
+using System.Globalization;
 using System.IO;
 using System.IO.Pipes;
 using System.Linq;
@@ -639,7 +640,7 @@ namespace Microsoft.PowerToys.Settings.UI.UnitTests
                     rejectionFromJunction);
                 Assert.IsTrue(string.IsNullOrEmpty(rejectionFromJunction));
 
-                Assert.AreEqual(resolvedFromTarget, resolvedFromJunction, ignoreCase: true);
+                Assert.AreEqual(resolvedFromTarget, resolvedFromJunction, ignoreCase: true, CultureInfo.InvariantCulture);
                 Assert.IsTrue(
                     resolvedFromTarget.EndsWith(expectedSuffix, StringComparison.OrdinalIgnoreCase),
                     $"Expected resolved path '{resolvedFromTarget}' to end with '{expectedSuffix}'.");
@@ -699,11 +700,11 @@ namespace Microsoft.PowerToys.Settings.UI.UnitTests
                         out var ownRejectionReason),
                     ownRejectionReason);
                 Assert.IsTrue(string.IsNullOrEmpty(ownRejectionReason));
-                Assert.AreEqual(resolvedPeerPath, resolvedOwnPath, ignoreCase: true);
+                Assert.AreEqual(resolvedPeerPath, resolvedOwnPath, ignoreCase: true, CultureInfo.InvariantCulture);
                 Assert.IsTrue(
                     resolvedPeerPath.StartsWith(@"\\?\", StringComparison.Ordinal),
                     $"Expected canonical long path '{resolvedPeerPath}' to retain extended-length prefix.");
-                Assert.IsGreaterThanOrEqualTo(260, resolvedPeerPath.Length - 4, "Canonical target path must exceed legacy MAX_PATH.");
+                Assert.IsTrue((resolvedPeerPath.Length - 4) >= 260, "Canonical target path must exceed legacy MAX_PATH.");
 
                 Assert.IsTrue(
                     MeetsSigningPolicy(resolvedOwnPath, resolvedPeerPath),
