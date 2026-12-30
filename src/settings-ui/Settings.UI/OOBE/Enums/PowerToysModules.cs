@@ -23,6 +23,7 @@ namespace Microsoft.PowerToys.Settings.UI.OOBE.Enums
         LightSwitch,
         MouseUtils,
         MouseWithoutBorders,
+        VideoConference,
         Peek,
         PowerRename,
         Run,

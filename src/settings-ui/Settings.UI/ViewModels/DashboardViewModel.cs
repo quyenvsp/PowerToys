@@ -505,6 +505,7 @@ namespace Microsoft.PowerToys.Settings.UI.ViewModels
                 ModuleType.PowerDisplay => GetModuleItemsPowerDisplay(),
                 ModuleType.PowerLauncher => GetModuleItemsPowerLauncher(),
                 ModuleType.PowerAccent => GetModuleItemsPowerAccent(),
+                ModuleType.VideoConference => GetModuleItemsVideoConference(),
                 ModuleType.Workspaces => GetModuleItemsWorkspaces(),
                 ModuleType.GrabAndMove => new ObservableCollection<DashboardModuleItem>(),
                 ModuleType.RegistryPreview => GetModuleItemsRegistryPreview(),
@@ -746,6 +747,20 @@ namespace Microsoft.PowerToys.Settings.UI.ViewModels
             var list = new List<DashboardModuleItem>
             {
                 new DashboardModuleShortcutItem() { Label = resourceLoader.GetString("Run_ShortDescription"), Shortcut = moduleSettingsRepository.SettingsConfig.Properties.OpenPowerLauncher.GetKeysList() },
+            };
+            return new ObservableCollection<DashboardModuleItem>(list);
+        }
+
+        private ObservableCollection<DashboardModuleItem> GetModuleItemsVideoConference()
+        {
+            ISettingsRepository<VideoConferenceSettings> moduleSettingsRepository = SettingsRepository<VideoConferenceSettings>.GetInstance(SettingsUtils.Default);
+            var settings = moduleSettingsRepository.SettingsConfig;
+            var list = new List<DashboardModuleItem>
+            {
+                new DashboardModuleShortcutItem() { Label = resourceLoader.GetString("VideoConference_CameraAndMicrophoneMuteHotkeyControl_Header/Header"), Shortcut = settings.Properties.MuteCameraAndMicrophoneHotkey.Value.GetKeysList() },
+                new DashboardModuleShortcutItem() { Label = resourceLoader.GetString("VideoConference_MicrophoneMuteHotkeyControl_Header/Header"), Shortcut = settings.Properties.MuteMicrophoneHotkey.Value.GetKeysList() },
+                new DashboardModuleShortcutItem() { Label = resourceLoader.GetString("VideoConference_MicrophonePushToTalkHotkeyControl_Header/Header"), Shortcut = settings.Properties.PushToTalkMicrophoneHotkey.Value.GetKeysList() },
+                new DashboardModuleShortcutItem() { Label = resourceLoader.GetString("VideoConference_CameraMuteHotkeyControl_Header/Header"), Shortcut = settings.Properties.MuteCameraHotkey.Value.GetKeysList() },
             };
             return new ObservableCollection<DashboardModuleItem>(list);
         }

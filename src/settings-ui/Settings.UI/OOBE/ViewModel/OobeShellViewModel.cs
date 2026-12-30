@@ -35,6 +35,7 @@ namespace Microsoft.PowerToys.Settings.UI.OOBE.ViewModel
             (PowerToysModules.LightSwitch, false),
             (PowerToysModules.MouseUtils, true),
             (PowerToysModules.MouseWithoutBorders, false),
+            (PowerToysModules.VideoConference, false),
             (PowerToysModules.Peek, false),
             (PowerToysModules.PowerDisplay, false),
             (PowerToysModules.PowerRename, false),

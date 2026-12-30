@@ -88,6 +88,23 @@ namespace Microsoft.PowerToys.Settings.UI.Library
             }
         }
 
+        private bool videoConference;
+
+        [JsonPropertyName("Video Conference")]
+        public bool VideoConference
+        {
+            get => videoConference;
+            set
+            {
+                if (videoConference != value)
+                {
+                    LogTelemetryEvent(value);
+                    videoConference = value;
+                    NotifyChange();
+                }
+            }
+        }
+
         private bool powerRename = true;
 
         public bool PowerRename

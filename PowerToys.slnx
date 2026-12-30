@@ -145,6 +145,11 @@
     </Project>
   </Folder>
   <Folder Name="/modules/" />
+  <Folder Name="/modules/VideoConference/">
+    <Project Path="src/modules/videoconference/VideoConferenceShared/VideoConferenceShared.vcxproj" Id="459e0768-7ebd-4c41-bba1-6db3b3815e0a" />
+    <Project Path="src/modules/videoconference/VideoConferenceModule/VideoConference.vcxproj" Id="5aba70de-3a3f-41f6-a1f5-d1f74f54f9bb" />
+    <Project Path="src/modules/videoconference/VideoConferenceProxyFilter/VideoConferenceProxyFilter.vcxproj" Id="ac2857b4-103d-4d6d-9740-926ebf785042" />
+  </Folder>
   <Folder Name="/modules/AdvancedPaste/">
     <Project Path="src/modules/AdvancedPaste/AdvancedPaste.CLI/AdvancedPaste.CLI.csproj">
       <Platform Solution="*|ARM64" Project="ARM64" />

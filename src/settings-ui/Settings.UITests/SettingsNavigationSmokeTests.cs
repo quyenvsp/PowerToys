@@ -74,6 +74,7 @@ public sealed class SettingsNavigationSmokeTests : UITestBase
         new NavigationCase("InputOutputNavItem", "MouseWithoutBordersNavItem"),
         new NavigationCase("InputOutputNavItem", "PowerDisplayNavItem"),
         new NavigationCase("InputOutputNavItem", "QuickAccentNavItem"),
+        new NavigationCase("InputOutputNavItem", "VideoConferenceNavItem"),
 
         // File management
         new NavigationCase("FileManagementNavItem", "PowerPreviewNavItem"),

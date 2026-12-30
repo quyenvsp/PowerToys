@@ -98,6 +98,7 @@
 		<WelcomeHeroIcon Include="$(RepoRoot)doc\images\icons\PowerDisplay.png" LinkName="PowerDisplay.png" />
 		<WelcomeHeroIcon Include="$(RepoRoot)doc\images\icons\PowerOCR.png" LinkName="TextExtractor.png" />
 		<WelcomeHeroIcon Include="$(RepoRoot)doc\images\icons\PowerRename.png" LinkName="PowerRename.png" />
+		<WelcomeHeroIcon Include="$(RepoRoot)doc\images\icons\VideoConferenceMute.png" LinkName="VideoConferenceMute.png" />
 		<WelcomeHeroIcon Include="$(RepoRoot)doc\images\icons\PowerToys Run.png" LinkName="PowerToysRun.png" />
 		<WelcomeHeroIcon Include="$(RepoRoot)doc\images\icons\Registry Preview.png" LinkName="RegistryPreview.png" />
 		<WelcomeHeroIcon Include="$(RepoRoot)doc\images\icons\Shortcut Guide.png" LinkName="ShortcutGuide.png" />

@@ -45,6 +45,7 @@ namespace Microsoft.PowerToys.Settings.UI.Controls
             new("MeasureTool", "MeasureTool", "Shell_MeasureTool/Content"),
             new("ShortcutGuide", "ShortcutGuide", "Shell_ShortcutGuide/Content"),
             new("QuickAccent", "QuickAccent", "Shell_QuickAccent/Content"),
+            new("VideoConferenceMute", "VideoConference", "Shell_VideoConference/Content"),
             new("Hosts", "Hosts", "Shell_Hosts/Content"),
             new("RegistryPreview", "RegistryPreview", "Shell_RegistryPreview/Content"),
             new("CommandNotFound", "CmdNotFound", "Shell_CmdNotFound/Content"),

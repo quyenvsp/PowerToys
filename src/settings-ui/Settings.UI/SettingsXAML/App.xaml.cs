@@ -482,6 +482,7 @@ namespace Microsoft.PowerToys.Settings.UI
                 case "QuickAccent": return typeof(PowerAccentPage);
                 case "FileExplorer": return typeof(PowerPreviewPage);
                 case "ShortcutGuide": return typeof(ShortcutGuidePage);
+                case "VideoConference": return typeof(VideoConferencePage);
                 case "PowerOcr": return typeof(PowerOcrPage);
                 case "MeasureTool": return typeof(MeasureToolPage);
                 case "Hosts": return typeof(HostsPage);
